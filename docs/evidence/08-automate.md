@@ -10,4 +10,4 @@
 
 ## Verification
 
-After the first push, inspect both workflow runs and confirm the Pages URL before marking this stage complete. Do not treat a successful local test as proof of a successful deployment.
+Verified on the published repository: the `ClinicGuard checks` workflow passed the 6-test suite, and the `Publish ClinicGuard` workflow deployed the static site successfully. The live URL was opened, all 6 findings were rendered, the billing discount case was inspected, and the Markdown report downloaded.

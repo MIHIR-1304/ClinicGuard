@@ -4,6 +4,8 @@
 
 It is not an EHR, diagnostic system, or treatment recommender. It runs locally in the browser, has no backend, and ships only fictional fixtures. No real patient data is required or sent anywhere.
 
+**Live demo:** [mihir-1304.github.io/ClinicGuard](https://mihir-1304.github.io/ClinicGuard/)
+
 ## Try it
 
 Requires Node.js 20 or newer. There are no dependencies to install.
